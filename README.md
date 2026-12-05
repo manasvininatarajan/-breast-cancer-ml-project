@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-The goal is to train models to distinguish between benign and malignant breast tumor samples using cell nucleus measurements.
+The goal is to train machine learning models to distinguish between benign and malignant breast tumor samples using cell nucleus measurements.
 
 ## Dataset
 Wisconsin Diagnostic Breast Cancer Dataset (WDBC)
